@@ -1,0 +1,23 @@
+{
+  "values": [
+    {
+      "field": "input.answer.count",
+      "value": 42,
+      "contract": "\"count: the number of open tickets on the owner's board\"",
+      "source": "derived:scripts/count.mjs",
+      "checked_against": "the board's own total, page:https://example.com/board"
+    },
+    {
+      "field": "input.answer.version",
+      "value": "2.4.1",
+      "contract": "\"version: the release the incident started in\"",
+      "source": "page:https://example.com/changelog#2.4.1"
+    },
+    {
+      "field": "input.ticket",
+      "value_from": "ticket.secret.json:ticket",
+      "contract": "\"ticket: the value start returned\"",
+      "source": "course-tool:start"
+    }
+  ]
+}
