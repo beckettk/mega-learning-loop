@@ -85,7 +85,7 @@ Briefs were blind from the fourth Challenge of week 2, so twelve Challenges had 
 
 ## From my notes to knowledge other agents can ask
 
-A week-1 lesson showed Andrej Karpathy's idea of a wiki that an agent maintains. I built one for the course, with the syllabus as its spine. A checker that runs over every page requires each term that the syllabus lists for a lesson to link to a page that explains it from that lesson's sources. When no source explains a term, the agent logs a gap: one dated line, committed alone.
+A week-1 lesson showed the idea of a wiki that an agent maintains. I built one for the course, with the syllabus as its spine. A checker that runs over every page requires each term that the syllabus lists for a lesson to link to a page that explains it from that lesson's sources. When no source explains a term, the agent logs a gap: one dated line, committed alone.
 
 A gap is not always the lesson's. Of the 14 gaps that later lessons or a second search answered, six were my wiki's own misses: the lesson had the material, and the agent's first pass did not find it. With that caveat, the gap log is a way to check any written spec, such as a syllabus, against what was taught. My syllabus is a copy I made from the course's site and schedule, so a gap can also come from the copy. The specific gaps stay out of this repo; I can share them with the course team privately.
 
@@ -99,7 +99,7 @@ The provenance hook once wrote a key from the fifth Challenge into the log. Then
 
 ## What the course asked for, and what is mine
 
-The course gave me the ideas of the agent-kept wiki, Herdr panes and a second model, and its daily notes on my setup asked for the MCP server, a notes index, skill evaluations and two of my hooks. The explainers use a skill by another developer, overment, three skills came from a deck the course shared, and the rest is mine, built with an agent under my direction.
+The course gave me the ideas of the agent-kept wiki, Herdr panes and a second model, and its daily notes on my setup asked for the MCP server, a notes index, skill evaluations and two of my hooks. The explainers use a skill by another developer, three skills came from a deck the course shared, and the rest is mine, built with an agent under my direction.
 
 ## If you build your own
 

@@ -1,6 +1,6 @@
 # Wiki rules
 
-These are the rules that my course wiki's agents follow, adapted from the wiki's own `AGENTS.md` so that they read without my folders. The course is MEGA.dev: 20 lessons, each ending in a Challenge, a hands-on task that my AI agent worked through the course's API. The wiki is an Obsidian vault, a folder of linked Markdown pages. It follows Andrej Karpathy's idea of a wiki that an LLM maintains: my course workspace is the raw material, the vault is the wiki, and agents keep it up to date. Adding a lesson to the wiki is called an ingest.
+These are the rules that my course wiki's agents follow, adapted from the wiki's own `AGENTS.md` so that they read without my folders. The course is MEGA.dev: 20 lessons, each ending in a Challenge, a hands-on task that my AI agent worked through the course's API. The wiki is an Obsidian vault, a folder of linked Markdown pages. It follows the idea of a wiki that an LLM maintains: my course workspace is the raw material, the vault is the wiki, and agents keep it up to date. Adding a lesson to the wiki is called an ingest.
 
 ## Two halves on every page
 

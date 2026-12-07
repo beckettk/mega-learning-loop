@@ -72,4 +72,4 @@ Agents in my other projects ask it for a lens, then apply the lens to code that 
 
 A citation that resolves proves that the page exists, not that it supports the point. I have no evaluation of citation quality yet.
 
-A week-1 lesson presented Andrej Karpathy's pattern of a wiki that an LLM maintains, and that day's daily brief, a morning note from the course, asked for an index, note metadata and a health check, which I built as asked. The course wiki, its syllabus checks, the gap log and `consult` are mine, and an agent wrote much of them under my direction. The wiki's rules for its agents are in [wiki-rules.md](../examples/wiki-rules.md).
+A week-1 lesson presented the pattern of a wiki that an LLM maintains, and that day's daily brief, a morning note from the course, asked for an index, note metadata and a health check, which I built as asked. The course wiki, its syllabus checks, the gap log and `consult` are mine, and an agent wrote much of them under my direction. The wiki's rules for its agents are in [wiki-rules.md](../examples/wiki-rules.md).

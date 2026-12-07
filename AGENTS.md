@@ -38,7 +38,7 @@ The README and the docs use each term in this one meaning.
 - **Tension table**: the study guide's table of points where two sources disagree, each side with its citation.
 - **Practice-run tutorial**: in week 4, a step-by-step walk-through of the instructor's build for the human's own hands.
 - **Prep text** and **picks file**: two files written from the Challenge page after the lesson brief. The prep text is for the human, to read or hear. The picks file gives the Driver and the Advisor the task parts, each with its lesson rules and at most four traps.
-- **Explainer**: an interactive diagram page of a system from the lesson, built with an explainer skill published by another developer, overment.
+- **Explainer**: an interactive diagram page of a system from the lesson, built with an explainer skill published by another developer.
 - **Notes**: the record after a task, written in a fresh session from the log and transcripts.
 - **Habit**: a practice the human is learning; the diary marks it held, broke or not tested per task.
 - **Bridge**: the program that carries messages between Driver and Advisor. **Send gate**: its rule that only the human's `/send`, right after `/draft`, moves a reply to the Driver.
